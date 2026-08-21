@@ -3,6 +3,10 @@ Streamlit frontend for the Multi-Modal Document Intelligence pipeline.
 Upload a PDF (text, scanned, or table-heavy) and ask questions across
 all content types, plus ask direct questions about embedded charts/images.
 """
+import sys
+import os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 import streamlit as st
 
 from src.rag_pipeline import MultiModalRAGPipeline
