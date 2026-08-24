@@ -7,11 +7,10 @@ from dotenv import load_dotenv
 load_dotenv()
 
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
-LLM_MODEL = "llama-3.1-8b-instant"
+LLM_MODEL = "openai/gpt-oss-20b"
 
-# Vision-capable model for chart/image Q&A. Groq's llama-3.2-vision models
-# handle image understanding; swap here if using a different provider.
-VISION_MODEL = "llama-3.2-11b-vision-preview"
+# Vision-capable model for chart/image Q&A.
+VISION_MODEL = "qwen/qwen3.6-27b"
 
 EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 
